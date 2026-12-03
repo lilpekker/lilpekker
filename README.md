@@ -6,7 +6,7 @@
 
 💻 **Minecraft Developer | Software Developer**
 
-I'm a developer with **3 years of experience** in software development, mainly focused on the Minecraft ecosystem. I work on Minecraft server development, plugins, backend systems, and web technologies.
+I'm a developer with **4 years of experience** in software development, mainly focused on the Minecraft ecosystem. I work on Minecraft server development, plugins, backend systems, and web technologies.
 
 I enjoy building projects, developing useful tools, managing servers, and learning new technologies.
 
