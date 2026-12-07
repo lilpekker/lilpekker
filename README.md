@@ -4,7 +4,7 @@
   <img src="https://img.shields.io/badge/Discord-lilpekker-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord: lilpekker" />
 </p>
 
-💻 **Minecraft Developer | Software Developer**
+💻 **Minecraft / Java Developer | Software Developer**
 
 I'm a developer with **4 years of experience** in software development, mainly focused on the Minecraft ecosystem. I work on Minecraft server development, plugins, backend systems, and web technologies.
 
